@@ -10,11 +10,12 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const uploadsDir = path.resolve(__dirname, '../../uploads');
 
-const detectLocalAsset = (extensions, preferredPrefixes = []) => {
+const detectLocalAsset = (extensions, preferredPrefixes = [], excludePrefixes = []) => {
   if (!fs.existsSync(uploadsDir)) return '';
   const files = fs.readdirSync(uploadsDir).filter((file) => {
     if (file.startsWith('.')) return false;
     const lower = file.toLowerCase();
+    if (excludePrefixes.some((prefix) => lower.startsWith(prefix))) return false;
     return extensions.some((ext) => lower.endsWith(ext));
   });
 
@@ -84,7 +85,11 @@ const PROJECTS_SEED = [
 ];
 
 export const seedDatabase = async () => {
-  const detectedPhoto = detectLocalAsset(['.jpg', '.jpeg', '.png', '.webp'], ['profile', 'avatar', 'atharv']);
+  const detectedPhoto = detectLocalAsset(
+    ['.jpg', '.jpeg', '.png', '.webp'],
+    ['profile', 'avatar', 'atharv', 'whatsapp'],
+    ['project-']
+  );
   const detectedResume = detectLocalAsset(['.pdf'], ['resume', 'cv', 'atharv']);
 
   // 1. Seed or sync Profile, Education, and Certificates
@@ -128,7 +133,11 @@ export const seedDatabase = async () => {
     console.log('Seeded profile, education, and certificates');
   } else {
     let changed = false;
-    if (detectedPhoto && (!existingProfile.profileImageUrl || !uploadedFileExists(existingProfile.profileImageUrl))) {
+    const isProjectImage = existingProfile.profileImageUrl?.startsWith('/uploads/project-');
+    if (
+      detectedPhoto &&
+      (!existingProfile.profileImageUrl || isProjectImage || !uploadedFileExists(existingProfile.profileImageUrl))
+    ) {
       existingProfile.profileImageUrl = detectedPhoto;
       changed = true;
     }

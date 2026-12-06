@@ -13,7 +13,7 @@ import {
 import HeroCanvas from '../three/HeroCanvas';
 import MagneticButton from '../MagneticButton';
 import { useTheme } from '../../context/ThemeContext';
-import { resolveAssetUrl } from '../../services/api';
+import { API_BASE, resolveAssetUrl } from '../../services/api';
 
 const HeroSection = ({ profile }) => {
   const { theme } = useTheme();
@@ -44,9 +44,8 @@ const HeroSection = ({ profile }) => {
 
   const handleResumeDownload = () => {
     setDownloading(true);
-    const base = import.meta.env.VITE_API_URL || '/api';
     const link = document.createElement('a');
-    link.href = `${base}/resume`;
+    link.href = `${API_BASE}/resume`;
     link.setAttribute('download', 'Atharv_Manik_Pawar_Resume.pdf');
     document.body.appendChild(link);
     link.click();
