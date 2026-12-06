@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" fill="none">
+  <defs>
+    <radialGradient id="bgGlow1" cx="25%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#05050b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="78%" cy="62%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#05050b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="accentPill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Studio backdrop -->
+  <rect width="1280" height="720" fill="#05050b"/>
+  <rect width="1280" height="720" fill="url(#bgGlow1)"/>
+  <rect width="1280" height="720" fill="url(#bgGlow2)"/>
+
+  <!-- Subtle floor reflection -->
+  <ellipse cx="640" cy="655" rx="460" ry="26" fill="#6366f1" fill-opacity="0.16"/>
+
+  <!-- Dashboard Device Shell -->
+  <g transform="translate(115, 72)">
+    <rect x="0" y="0" width="1050" height="576" rx="26" fill="#0b0d1c" fill-opacity="0.96" stroke="url(#frameBorder)" stroke-width="2.2"/>
+
+    <!-- Top App Bar -->
+    <rect x="2" y="2" width="1046" height="62" rx="24" fill="#101328"/>
+    <circle cx="40" cy="33" r="14" fill="url(#accentPill)"/>
+    <path d="M34 33h12M40 27v12" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <text x="66" y="38" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700">Mess Management System</text>
+
+    <text x="370" y="37" fill="#a78bfa" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600">Dashboard</text>
+    <rect x="366" y="54" width="74" height="3" rx="1.5" fill="#8b5cf6"/>
+    <text x="470" y="37" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="13">Meal Records</text>
+    <text x="580" y="37" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="13">Attendance</text>
+    <text x="680" y="37" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="13">Monthly Billing</text>
+    <text x="802" y="37" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="13">Expenses</text>
+
+    <rect x="920" y="19" width="102" height="28" rx="14" fill="#1e223d" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <circle cx="937" cy="33" r="4.5" fill="#34d399"/>
+    <text x="950" y="37" fill="#e2e8f0" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" font-weight="600">Full Stack</text>
+
+    <!-- Row 1 KPI Cards -->
+    <g transform="translate(28, 86)">
+      <!-- Card 1 -->
+      <rect x="0" y="0" width="234" height="106" rx="16" fill="#12152b" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="18" y="28" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Active Students</text>
+      <text x="18" y="64" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700">248</text>
+      <rect x="18" y="79" width="92" height="16" rx="8" fill="#10b981" fill-opacity="0.16"/>
+      <text x="27" y="91" fill="#34d399" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="600">+12% This Month</text>
+
+      <!-- Card 2 -->
+      <rect x="253" y="0" width="234" height="106" rx="16" fill="#12152b" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="271" y="28" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Today's Meal Attendance</text>
+      <text x="271" y="64" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700">94.2%</text>
+      <rect x="271" y="81" width="194" height="8" rx="4" fill="#1e293b"/>
+      <rect x="271" y="81" width="176" height="8" rx="4" fill="url(#accentPill)"/>
+
+      <!-- Card 3 -->
+      <rect x="506" y="0" width="234" height="106" rx="16" fill="#12152b" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="524" y="28" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Automated Monthly Billing</text>
+      <text x="524" y="64" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700">₹3,42,800</text>
+      <rect x="524" y="79" width="96" height="16" rx="8" fill="#3b82f6" fill-opacity="0.18"/>
+      <text x="534" y="91" fill="#60a5fa" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="600">98% Settled</text>
+
+      <!-- Card 4 -->
+      <rect x="759" y="0" width="235" height="106" rx="16" fill="#12152b" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="777" y="28" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Monthly Mess Expenses</text>
+      <text x="777" y="64" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700">₹1,86,450</text>
+      <rect x="777" y="79" width="110" height="16" rx="8" fill="#8b5cf6" fill-opacity="0.18"/>
+      <text x="787" y="91" fill="#c4b5fd" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="600">Groceries &amp; Staff</text>
+    </g>
+
+    <!-- Row 2 Left: Attendance & Billing Chart -->
+    <g transform="translate(28, 212)">
+      <rect x="0" y="0" width="590" height="334" rx="18" fill="#111428" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="22" y="34" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">Weekly Meal Attendance &amp; Billing Trend</text>
+      <text x="22" y="54" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">Breakfast, Lunch &amp; Dinner logs synced with MongoDB</text>
+
+      <!-- Horizontal grid lines -->
+      <line x1="28" y1="100" x2="562" y2="100" stroke="#ffffff" stroke-opacity="0.06"/>
+      <line x1="28" y1="152" x2="562" y2="152" stroke="#ffffff" stroke-opacity="0.06"/>
+      <line x1="28" y1="204" x2="562" y2="204" stroke="#ffffff" stroke-opacity="0.06"/>
+      <line x1="28" y1="256" x2="562" y2="256" stroke="#ffffff" stroke-opacity="0.06"/>
+
+      <!-- Bars -->
+      <rect x="48" y="138" width="44" height="142" rx="8" fill="url(#barGrad)"/>
+      <text x="58" y="302" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Mon</text>
+
+      <rect x="122" y="114" width="44" height="166" rx="8" fill="url(#barGrad)"/>
+      <text x="133" y="302" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Tue</text>
+
+      <rect x="196" y="96" width="44" height="184" rx="8" fill="url(#barGrad)"/>
+      <text x="206" y="302" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Wed</text>
+
+      <rect x="270" y="124" width="44" height="156" rx="8" fill="url(#barGrad)"/>
+      <text x="281" y="302" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Thu</text>
+
+      <rect x="344" y="102" width="44" height="178" rx="8" fill="url(#barGrad)"/>
+      <text x="357" y="302" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Fri</text>
+
+      <rect x="418" y="88" width="44" height="192" rx="8" fill="url(#barGrad)"/>
+      <text x="429" y="302" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Sat</text>
+
+      <rect x="492" y="118" width="44" height="162" rx="8" fill="url(#barGrad)"/>
+      <text x="503" y="302" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Sun</text>
+    </g>
+
+    <!-- Row 2 Right: Student Billing & Meal Schedule -->
+    <g transform="translate(636, 212)">
+      <rect x="0" y="0" width="386" height="334" rx="18" fill="#111428" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="22" y="34" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">Student Meal &amp; Billing Records</text>
+      <text x="22" y="54" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">Automated monthly invoice status</text>
+
+      <!-- Row items -->
+      <rect x="20" y="76" width="346" height="52" rx="12" fill="#181c36" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="36" y="99" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600">Full Meal Plan — Batch A</text>
+      <text x="36" y="117" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11">28 Days • ₹3,200 / student</text>
+      <rect x="278" y="90" width="72" height="24" rx="12" fill="#10b981" fill-opacity="0.18"/>
+      <text x="296" y="106" fill="#34d399" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Paid</text>
+
+      <rect x="20" y="140" width="346" height="52" rx="12" fill="#181c36" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="36" y="163" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600">Lunch &amp; Dinner Plan — Batch B</text>
+      <text x="36" y="181" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11">26 Days • ₹2,600 / student</text>
+      <rect x="278" y="154" width="72" height="24" rx="12" fill="#10b981" fill-opacity="0.18"/>
+      <text x="296" y="170" fill="#34d399" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Paid</text>
+
+      <rect x="20" y="204" width="346" height="52" rx="12" fill="#181c36" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="36" y="227" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600">Hostel Mess — Batch C</text>
+      <text x="36" y="245" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Attendance Rebate Applied</text>
+      <rect x="266" y="218" width="84" height="24" rx="12" fill="#8b5cf6" fill-opacity="0.22"/>
+      <text x="282" y="234" fill="#c4b5fd" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Updated</text>
+
+      <rect x="20" y="268" width="346" height="46" rx="12" fill="url(#accentPill)" fill-opacity="0.2" stroke="#8b5cf6" stroke-opacity="0.4"/>
+      <text x="36" y="295" fill="#e2e8f0" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="600">REST API • Express.js + MongoDB CRUD Active</text>
+    </g>
+  </g>
+</svg>
